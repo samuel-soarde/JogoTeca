@@ -12,27 +12,18 @@ if sinal == '+':
         print('Parabéns, você acertou!')
     else:
         print(f'O resultado era {n1+n2}, que pena! Inicializando a sequência de autodestruição!')
-        sleep(4)
-        hotkey('win','r')
-        press('enter')
 elif sinal == '-':
     resultado = n1 - n2
     if conta == resultado:
         print('Parabéns, você acertou!')
     else:
         print(f'O resultado era {n1-n2}, que pena! Inicializando a sequência de autodestruição!')
-        sleep(4)
-        hotkey('win','r')
-        press('enter')
 elif sinal == '*':
     resultado = n1 * n2
     if conta == resultado:
         print('Parabéns, você acertou!')
     else:
         print(f'O resultado era {n1*n2}, que pena! Inicializando a sequência de autodestruição!')
-        sleep(4)
-        hotkey('win','r')
-        press('enter')
 elif sinal == '/':
     if n2 == 0:
         print('Inicializando a sequência de autodestruição!')
@@ -42,6 +33,3 @@ elif sinal == '/':
             print('Parabéns, você acertou!')
         else:
             print(f'O resultado era {n1/n2}, que pena! Inicializando a sequência de autodestruição!')
-            sleep(4)
-            hotkey('win','r')
-            press('enter')
