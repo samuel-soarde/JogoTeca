@@ -17,6 +17,7 @@ print("""
 | |                                           | |               
 |_|                                           |_|               """)
 
+
 esc = int(input(f'{verde}[ 1 ] par\n[ 2 ] impar{limpa}\nEscolha: '))
 if esc == 1:
     print(f'\n{vermelho}Então eu sou Ímpar!{limpa}')
