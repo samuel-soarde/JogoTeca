@@ -18,35 +18,36 @@ print(f"""{rosa}
 |_|                                           |_|               {limpa}""")
 
 
-esc = int(input(f'{verde}[ 1 ] par\n[ 2 ] impar{limpa}\nEscolha: '))
-if esc == 1:
+esc = input(f'{verde}[ 1 ] par\n[ 2 ] impar{limpa}\nEscolha: ')
+if esc == '1':
     print(f'\n{vermelho}Então eu sou Ímpar!{limpa}')
-else:
+elif esc == '2':
     print(f'\n{vermelho}Então eu sou Par!{limpa}')
-
-
-humano = int(input(f'\nEscolha entre {verde}[ 0 ]{limpa} à {verde}[ 10 ]{limpa}\nEscolha: '))
-
-if humano >= 1 and humano <= 10:
-
-    print(x)
-    print(f'\033[32mHumano escolhe: {humano}\n\033[31mComputador escolhe: {computador}\033[m')
-    print(x)
-
-    if esc == 1: #escolha par
-        res = humano + computador #somar os 2 numeros q o pc e eu escolhi
-        if res % 2 == 0: #se for par, eu venço
-            print(f'{verde}Você{limpa} venceu!')
-        else: #se for impar, eu perco
-            print(f'O {vermelho}Computador{limpa} venceu!')
-
-    elif esc == 2: #escolha impar
-        res = humano + computador #somar os 2 numeros q o pc e eu escolhi
-        if res % 2 == 1: #se for impar, eu venço
-            print(f'{verde}Você{limpa} venceu!')
-        else: #se for par, eu perco
-            print(f'O {vermelho}Computador{limpa} venceu!')
-
+elif esc != '1' or esc != '2':
+    print('Escolha par ou impar.')
 else:
-    print(f'{rosa}Escolha entre 0 à 10')
-    exit()
+    humano = int(input(f'\nEscolha entre {verde}[ 0 ]{limpa} à {verde}[ 10 ]{limpa}\nEscolha: '))
+
+    if humano >= 1 and humano <= 10:
+
+        print(x)
+        print(f'\033[32mHumano escolhe: {humano}\n\033[31mComputador escolhe: {computador}\033[m')
+        print(x)
+
+        if esc == 1: #escolha par
+            res = humano + computador #somar os 2 numeros q o pc e eu escolhi
+            if res % 2 == 0: #se for par, eu venço
+                print(f'{verde}Você{limpa} venceu!')
+            else: #se for impar, eu perco
+                print(f'O {vermelho}Computador{limpa} venceu!')
+
+        elif esc == 2: #escolha impar
+            res = humano + computador #somar os 2 numeros q o pc e eu escolhi
+            if res % 2 == 1: #se for impar, eu venço
+                print(f'{verde}Você{limpa} venceu!')
+            else: #se for par, eu perco
+                print(f'O {vermelho}Computador{limpa} venceu!')
+
+    else:
+        print(f'{rosa}Escolha entre 0 à 10')
+        exit()
