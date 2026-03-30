@@ -3,7 +3,9 @@ computador = randint(0,10)
 
 vermelho = '\033[31m'
 verde = '\033[32m'
+rosa = '\033[35m'
 limpa = '\033[m'
+x = '-=-' * 20
 
 print("""
                                    _                            
@@ -16,25 +18,28 @@ print("""
 |_|                                           |_|               """)
 
 esc = int(input(f'{verde}[ 1 ] par\n[ 2 ] impar{limpa}\nEscolha: '))
+if esc == 1:
+    print(f'\n{vermelho}Então eu sou Ímpar!{limpa}')
+else:
+    print(f'\n{vermelho}Então eu sou Par!{limpa}')
+
 
 humano = int(input(f'\nEscolha entre {verde}[ 0 ]{limpa} à {verde}[ 10 ]{limpa}\nEscolha: '))
 
-
-
 if humano >= 1 and humano <= 10:
 
-    print('-=-'*20)
+    print(x)
     print(f'\033[32mHumano escolhe: {humano}\n\033[31mComputador escolhe: {computador}\033[m')
-    print('-=-'*20)
+    print(x)
 
-    if esc == 1: #par
+    if esc == 1: #escolha par
         res = humano + computador #somar os 2 numeros q o pc e eu escolhi
         if res % 2 == 0: #se for par, eu venço
             print(f'{verde}Você{limpa} venceu!')
         else: #se for impar, eu perco
             print(f'O {vermelho}Computador{limpa} venceu!')
 
-    elif esc == 2: #impar
+    elif esc == 2: #escolha impar
         res = humano + computador #somar os 2 numeros q o pc e eu escolhi
         if res % 2 == 1: #se for impar, eu venço
             print(f'{verde}Você{limpa} venceu!')
@@ -42,5 +47,5 @@ if humano >= 1 and humano <= 10:
             print(f'O {vermelho}Computador{limpa} venceu!')
 
 else:
-    print('Escolha entre 1 à 10')
+    print(f'{rosa}Escolha entre 0 à 10')
     exit()
