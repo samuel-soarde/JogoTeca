@@ -1,5 +1,4 @@
 from random import randint
-from pyautogui import sleep, hotkey, press
 
 print("""
   /$$$$$$  /$$$$$$$  /$$$$$$ /$$    /$$ /$$$$$$ /$$   /$$ /$$   /$$  /$$$$$$        /$$   /$$ /$$   /$$ /$$      /$$ /$$$$$$$$ /$$$$$$$   /$$$$$$ 
