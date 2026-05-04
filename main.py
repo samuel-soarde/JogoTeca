@@ -1,4 +1,5 @@
 #fonte: Coder Mini
+#patorjk
 while True:
     print("""\033[31m
                                                                             
