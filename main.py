@@ -1,0 +1,32 @@
+print("""\033[31m
+                                                                            
+     ▄▄▄   ▄▄▄▄▄    ▄▄▄▄▄▄▄    ▄▄▄▄▄   ▄▄▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄   ▄▄▄▄   
+     ███ ▄███████▄ ███▀▀▀▀▀  ▄███████▄ ▀▀▀███▀▀▀ ███▀▀▀▀▀ ███▀▀▀▀▀ ▄██▀▀██▄ 
+     ███ ███   ███ ███       ███   ███    ███    ███▄▄    ███      ███  ███ 
+▄▄▄  ███ ███▄▄▄███ ███  ███▀ ███▄▄▄███    ███    ███      ███      ███▀▀███ 
+ ▀████▀   ▀█████▀  ▀██████▀   ▀█████▀     ███    ▀███████ ▀███████ ███  ███ 
+                        Desenvolvido por: Samuel\033[35m
+
+\033[32m[1]\033[m - \033[35mMad Libs
+\033[32m[2]\033[m - \033[35mAdivinha número
+\033[32m[3]\033[m - \033[35mPar ou Ímpar
+\033[32m[4]\033[m - \033[35mJokenpô
+\033[32m[5]\033[35m - \033[35mCara ou Coroa\033[m""")
+escolha = int(input('Sua escolha: '))
+if escolha == 1:
+    from j01_mad_libs.mad_libs import mad_libs 
+    mad_libs() #testado
+elif escolha == 2:
+    from j02_advinha_numero.adivinha_numero import adivinha_numero 
+    adivinha_numero() #testado
+elif escolha == 3:
+    from j03_par_impar.par_impar import par_impar
+    par_impar() #testado
+elif escolha == 4:
+    from j04_jokenpô.jokenpô import jokenpo
+    jokenpo() #testado
+elif escolha == 5:
+    from j05_cara_ou_coroa.cara_ou_coroa import cara_coroa
+    cara_coroa() #testado
+else:
+    print('Escolha entre 1 à 5!')

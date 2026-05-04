@@ -1,4 +1,5 @@
-print("""
+def mad_libs():
+    print("""
           _____                    _____                    _____                            _____            _____                    _____                    _____          
          /\    \                  /\    \                  /\    \                          /\    \          /\    \                  /\    \                  /\    \         
         /::\____\                /::\    \                /::\    \                        /::\____\        /::\    \                /::\    \                /::\    \        
@@ -30,14 +31,14 @@ print("""
                                                                                              
                                                                                                                                                                                                                                                                                           
 """)
-verbo = input('Fale um verbo: ')
-animal = input('Fale um animal: ')
-adjetivo = input('Fale um adjetivo: ')
-objeto = input('Fale um objeto: ')
-lugar = input('Fale um lugar: ')
-emoção = input('Fale uma emoção: ')
-vilao = input('Digite alguém para ser um vilão: ')
-print(f"""    Era uma vez, num local longínquo, um {adjetivo} {animal}, e em como estava sentindo {emoção} decidiu ir para o(a) {lugar}.
+    verbo = input('Fale um verbo: ')
+    animal = input('Fale um animal: ')
+    adjetivo = input('Fale um adjetivo: ')
+    objeto = input('Fale um objeto: ')
+    lugar = input('Fale um lugar: ')
+    emoção = input('Fale uma emoção: ')
+    vilao = input('Digite alguém para ser um vilão: ')
+    print(f"""  \033[32mEra uma vez, num local longínquo, um {adjetivo} {animal}, e em como estava sentindo {emoção} decidiu ir para o(a) {lugar}.
     Nesta grande viagem, ele encontrou algo totalmente inesperado, encontrou um(a) {objeto}.
     'O que faz aqui {adjetivo} {animal}?' - Disse o(a) {objeto}
     'Eu estava sentindo {emoção}, então decidi viajar para {lugar}'
@@ -52,4 +53,4 @@ print(f"""    Era uma vez, num local longínquo, um {adjetivo} {animal}, e em co
     'Não há necessidade de agradecer {adjetivo} {animal}, vamos {verbo} aqui enquanto esperamos a polícia prender o(a) {vilao}'
     E o {animal} e o {objeto} viveram felizes por 5 minutos até a polícia chegar.
     A polícia levou todos os três presos por pertubar a paz de todos no(a) {lugar}.
-""")
+    """)
