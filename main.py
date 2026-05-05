@@ -1,25 +1,33 @@
 #fonte: Coder Mini
 #patorjk
+pret = '\033[30m'
+verm = '\033[31m'
+verd = '\033[32m'
+amar = '\033[33m'
+azul = '\033[34m'
+rosa = '\033[35m'
+cian = '\033[36m'
+limp = '\033[m'
 while True:
-    print("""\033[31m
+    print(f"""{cian}
                                                                             
      ▄▄▄   ▄▄▄▄▄    ▄▄▄▄▄▄▄    ▄▄▄▄▄   ▄▄▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄   ▄▄▄▄   
      ███ ▄███████▄ ███▀▀▀▀▀  ▄███████▄ ▀▀▀███▀▀▀ ███▀▀▀▀▀ ███▀▀▀▀▀ ▄██▀▀██▄ 
      ███ ███   ███ ███       ███   ███    ███    ███▄▄    ███      ███  ███ 
 ▄▄▄  ███ ███▄▄▄███ ███  ███▀ ███▄▄▄███    ███    ███      ███      ███▀▀███ 
  ▀████▀   ▀█████▀  ▀██████▀   ▀█████▀     ███    ▀███████ ▀███████ ███  ███ 
-                        \033[1;31mDesenvolvido por: Samuel\033[35m
+                        {verm}Desenvolvido por: Samuel
 
-\033[32m[ 1 ]\033[35m - \033[35mMad Libs
-\033[32m[ 2 ]\033[35m - \033[35mAdivinha número
-\033[32m[ 3 ]\033[35m - \033[35mPar ou Ímpar
-\033[32m[ 4 ]\033[35m - \033[35mJokenpô
-\033[32m[ 5 ]\033[35m - \033[35mCara ou Coroa
-\033[32m[ 6 ]\033[35m - \033[35mSuper adivinha número
+{verd}[ 1 ]{amar} - {rosa}Mad Libs
+{verd}[ 2 ]{amar} - {rosa}Adivinha número
+{verd}[ 3 ]{amar} - {rosa}Par ou Ímpar
+{verd}[ 4 ]{amar} - {rosa}Jokenpô
+{verd}[ 5 ]{amar} - {rosa}Cara ou Coroa
+{verd}[ 6 ]{amar} - {rosa}Super adivinha número
 
       
 
-\033[32m[ 0 ]\033[35m - \033[35mSair\033[m""")
+{verm}[ 0 ] - Sair{limp}""")
     escolha = input('Sua escolha: ')
     if escolha == '0':
         print('Até a próxima!')

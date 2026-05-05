@@ -8,9 +8,9 @@ def super_adivinha():
 ███  ███ ██████▀  ▄███▄   ▀████▀   ▄███▄ ███    ███ ███   ███ ███  ███    ███    ███ ▀██████▀ ███      ███ ▀███████ ███  ▀███  ▀█████▀    ████████ ██ ▀████▀  
                                             \033[31mPensei em um número entre 0 à 100, tente adivinhá-lo\033[m """)
     computador = random.randint(0,100)
-    vidas = 3
+    vidas = 5
     if vidas > 0:
-        print('Vidas: ❤ ❤ ❤')
+        print('Vidas:','❤ '*vidas)
     while True:
         numh = int(input('Digite o número: '))
         if computador == numh:
