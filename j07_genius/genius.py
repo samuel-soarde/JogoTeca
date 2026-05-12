@@ -20,6 +20,14 @@ def cores_tela(cor):
     sleep(0.3)
 #colocar cor na tela usando o dicionario "cores"
 
+def titulo():
+    print(f"""{amar}                                                 
+ ▄▄▄▄▄▄▄   ▄▄▄▄▄▄▄ ▄▄▄    ▄▄▄ ▄▄▄▄▄ ▄▄▄  ▄▄▄  ▄▄▄▄▄▄▄ 
+███▀▀▀▀▀  ███▀▀▀▀▀ ████▄  ███  ███  ███  ███ █████▀▀▀ 
+███       ███▄▄    ███▀██▄███  ███  ███  ███  ▀████▄  
+███  ███▀ ███      ███  ▀████  ███  ███▄▄███    ▀████ 
+▀██████▀  ▀███████ ███    ███ ▄███▄ ▀██████▀ ███████▀""")
+
 cores = {'M': 'E0',#Amarelo
         'A': '90', #Azul
         'V': 'A0', #Verde
@@ -30,15 +38,8 @@ def genius():
     fase = 1
     lista_cores = ['M','A','V','R']
     jogo = []
-
-    print(f"""{amar}                                                 
- ▄▄▄▄▄▄▄   ▄▄▄▄▄▄▄ ▄▄▄    ▄▄▄ ▄▄▄▄▄ ▄▄▄  ▄▄▄  ▄▄▄▄▄▄▄ 
-███▀▀▀▀▀  ███▀▀▀▀▀ ████▄  ███  ███  ███  ███ █████▀▀▀ 
-███       ███▄▄    ███▀██▄███  ███  ███  ███  ▀████▄  
-███  ███▀ ███      ███  ▀████  ███  ███▄▄███    ▀████ 
-▀██████▀  ▀███████ ███    ███ ▄███▄ ▀██████▀ ███████▀
-                \033[1;36mSEJA BEM-VINDO{limp}""")
-
+    titulo()
+    print(f'\033[1;36m                   SEJA BEM-VINDO{limp}')
     input('         Pressione ENTER para começar')
     limpar_tela()
 
@@ -57,7 +58,8 @@ def genius():
             print('A sequência era:',*jogo)
             break
         else:
-            if len(jogo) >= 8:
+            if len(jogo) >= 2:
+                titulo()
                 print(f'{amar}Você venceu!{limp}')
                 sleep(2)
                 break

@@ -9,11 +9,13 @@ rosa = '\033[35m'
 cian = '\033[36m'
 limp = '\033[m'
 
+import random
 import os
 from time import sleep
 def limpar_tela(tempo=5):
     sleep(tempo)
     os.system('cls')
+dia = random.randint(1,7)
 
 while True:
     print(f"""{cian}
@@ -24,6 +26,7 @@ while True:
 ▄▄▄  ███ ███▄▄▄███ ███  ███▀ ███▄▄▄███    ███    ███      ███      ███▀▀███ 
  ▀████▀   ▀█████▀  ▀██████▀   ▀█████▀     ███    ▀███████ ▀███████ ███  ███ 
                         {verm}Desenvolvido por: Samuel
+                        Escolha do dia: {dia}
 
 {verd}[ 1 ]{amar} - {rosa}Mad Libs
 {verd}[ 2 ]{amar} - {rosa}Adivinha número
