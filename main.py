@@ -8,6 +8,13 @@ azul = '\033[34m'
 rosa = '\033[35m'
 cian = '\033[36m'
 limp = '\033[m'
+
+import os
+from time import sleep
+def limpar_tela(tempo=5):
+    sleep(tempo)
+    os.system('cls')
+
 while True:
     print(f"""{cian}
                                                                             
@@ -36,6 +43,7 @@ while True:
     elif escolha == '1':
         from j01_mad_libs.mad_libs import mad_libs 
         mad_libs() #testado
+        limpar_tela(20)
     elif escolha == '2':
         from j02_advinha_numero.adivinha_numero import adivinha_numero 
         adivinha_numero() #testado
@@ -48,15 +56,16 @@ while True:
     elif escolha == '5':
         from j05_cara_ou_coroa.cara_ou_coroa import cara_coroa
         cara_coroa() #testado
+    elif escolha == '6': 
+        from j06_adivinha_número_super.super_adivinha import super_adivinha
+        super_adivinha() #testado
     elif escolha == '6':
         from j06_adivinha_número_super.super_adivinha import super_adivinha
-        super_adivinha()
-    elif escolha == '6':
-        from j06_adivinha_número_super.super_adivinha import super_adivinha
-        super_adivinha()
+        super_adivinha() #testado
     elif escolha == '7':
         from j07_genius.genius import genius
-        genius()
+        genius() #testado
         
     else:
         print('Escolha entre 1 à 6!')
+    limpar_tela()

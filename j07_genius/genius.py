@@ -27,6 +27,7 @@ cores = {'M': 'E0',#Amarelo
 #dicionario de cores
 
 def genius():
+    fase = 1
     lista_cores = ['M','A','V','R']
     jogo = []
 
@@ -52,15 +53,19 @@ def genius():
         for letra in jogador:
             lista_jogador.append(letra)
         if lista_jogador != jogo:
-            print('Você Errou!')
+            print(f'{verm}Você Errou!{limp} Você perdeu na {amar}fase {fase}{limp}')
             print('A sequência era:',*jogo)
             break
         else:
-            if len(jogo) >= 5:
+            if len(jogo) >= 8:
                 print(f'{amar}Você venceu!{limp}')
                 sleep(2)
                 break
             else:
-                print('Você acertou!\nPróxima fase começando')
+                fase += 1
+                print(f'Você acertou!\nFase {fase} começando')
                 sleep(1)
                 limpar_tela()
+
+if __name__ == "__main__":
+    genius()

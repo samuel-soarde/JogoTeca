@@ -21,7 +21,7 @@ def mad_libs():
     O(a) {adjetivo} {animal} se preparou rapidamente para {verbo} com o(a) {objeto}.
     
     Após ter {verbo} com o(a) {objeto} o {adjetivo} {animal} se despede agradecendo por o tempo que partilharam
-    chegando no(a) {lugar}, {animal} finalmente se sente livre de {emoção} e fica por alguns momentos livre de seus penamentos
+    chegando no(a) {lugar}, {animal} finalmente se sente livre de {emoção} e fica por alguns momentos livre de seus pensamentos
     porém o(a) grande {vilao} chega 'HAHAHA {animal}, eu vim aqui para te derrotar!'
     o(a) {adjetivo} {animal} grita por ajuda, e de trás do(a) {vilao} o(a) {objeto} de antes aparece o nocauteando!
     'Obrigado {objeto}! Agora eu posso ficar mais calmo graças a você!' - Disse o {animal}
