@@ -24,6 +24,7 @@ while True:
 {verd}[ 4 ]{amar} - {rosa}Jokenpô
 {verd}[ 5 ]{amar} - {rosa}Cara ou Coroa
 {verd}[ 6 ]{amar} - {rosa}Super adivinha número
+{verd}[ 7 ]{amar} - {rosa}Genius
 
       
 
@@ -50,5 +51,12 @@ while True:
     elif escolha == '6':
         from j06_adivinha_número_super.super_adivinha import super_adivinha
         super_adivinha()
+    elif escolha == '6':
+        from j06_adivinha_número_super.super_adivinha import super_adivinha
+        super_adivinha()
+    elif escolha == '7':
+        from j07_genius.genius import genius
+        genius()
+        
     else:
         print('Escolha entre 1 à 6!')
