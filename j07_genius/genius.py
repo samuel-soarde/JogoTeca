@@ -58,7 +58,7 @@ def genius():
             print('A sequência era:',*jogo)
             break
         else:
-            if len(jogo) >= 2:
+            if len(jogo) >= 8:
                 titulo()
                 print(f'{amar}Você venceu!{limp}')
                 sleep(2)
