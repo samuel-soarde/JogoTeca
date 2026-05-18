@@ -15,7 +15,7 @@ def super_adivinha():
         numh = int(input('Digite o número: '))
         if computador == numh:
             print('\033[33mParabéns! Você acertou.\033[m')
-            print(f'Vidas:','❤'*vidas)
+            print(f'Vidas:','❤ '*vidas)
             break
         else:
             print('\nNão foi dessa vez.')

@@ -71,4 +71,6 @@ while True:
         
     else:
         print('Escolha entre 1 à 6!')
+        sleep(2)
+        continue
     limpar_tela()
