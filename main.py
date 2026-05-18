@@ -15,7 +15,7 @@ from time import sleep
 def limpar_tela(tempo=5):
     sleep(tempo)
     os.system('cls')
-dia = random.randint(1,7)
+dia = random.randint(1,8)
 
 while True:
     print(f"""{cian}
