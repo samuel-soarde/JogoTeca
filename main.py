@@ -35,6 +35,7 @@ while True:
 {verd}[ 5 ]{amar} - {rosa}Cara ou Coroa
 {verd}[ 6 ]{amar} - {rosa}Super adivinha número
 {verd}[ 7 ]{amar} - {rosa}Genius
+{verd}[ 8 ]{amar} - {rosa}Forca
 
       
 
@@ -68,9 +69,12 @@ while True:
     elif escolha == '7':
         from j07_genius.genius import genius
         genius() #testado
+    elif escolha == '8':
+        from j08_forca.jogo_da_forca import jogar_forca
+        jogar_forca() #testado
         
     else:
-        print('Escolha entre 1 à 6!')
+        print('Escolha entre 1 à 8!')
         sleep(2)
         continue
     limpar_tela()
