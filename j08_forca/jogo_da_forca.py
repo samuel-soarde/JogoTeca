@@ -114,8 +114,12 @@ def perguntar_letra(pc,letras) -> str:
         return pessoa
     while len(pessoa) != 1 or pessoa.isnumeric():
         pessoa = input('UMA LETRA!').upper()
+        if pessoa == pc:
+            break
     while pessoa in letras:
         pessoa = input('DIGITE OUTRA LETRA: ').upper()
+        if pessoa == pc:
+            break
     return pessoa
 
 def comparar_listas(pessoa,palavra, tracinhos):
