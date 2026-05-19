@@ -95,7 +95,7 @@ def desenhar_forca(erro:int,letras):
   |   /\
   |
 -----""")
-        print(f"{limp}Letras usadas:",*letras)
+        print(f"{limp}Letras erradas:",*letras)
         print(f'{verm}VOCÊ PERDEU!{limp}')
     print(limp)
 
@@ -134,8 +134,8 @@ def comparar_listas(pessoa,palavra, tracinhos):
     else:
         return False
 
-def vencer():
-    print('Você VENCEU!')
+def vencer(palavra):
+    print(f'Você VENCEU!\nA palavra era: {palavra}')
     print('PARABÉNS!')
 
 
@@ -167,18 +167,18 @@ def jogar_forca():
         print(f'A palavra tem {len(palavra_escolhida)} letras.')
         #informações sobre a palvra
         letra = perguntar_letra(palavra_escolhida,letras)
-        letras.append(letra) #lista para mostrar as letras já usadas
         comparacao = comparar_listas(letra,palavra_escolhida,tracinhos)
         if letra == palavra_escolhida:
-            vencer()
+            vencer(palavra_escolhida)
             break
         #se a variável letra for igual à palavra_escolhida, vence
         elif ''.join(tracinhos) == palavra_escolhida:
-            vencer()
+            vencer(palavra_escolhida)
             break
         #se a junção de todas as letras for igual à palavra_escolhida, vence
         elif comparacao == False:
             erro += 1
+            letras.append(letra) #lista para mostrar as letras já usadas
             if erro >= 6:
                 desenhar_forca(erro,letras)
                 print('A palavra é:',palavra_escolhida)
