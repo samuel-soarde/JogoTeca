@@ -118,7 +118,7 @@ def perguntar_letra(pc,letras) -> str:
         pessoa = input('DIGITE OUTRA LETRA: ').upper()
     return pessoa
 
-def comparar_listas(pessoa,palavra, erros, tracinhos):
+def comparar_listas(pessoa,palavra, tracinhos):
     """Compara a palavra escolhida com a letra escolhida pelo usuário"""
     acerto = False
     for x in range(len(palavra)):
@@ -145,6 +145,7 @@ def printar_titulo():
  ▀████▀  ▀███▀ ▀████ ▀███▀   ▀████ ▀█▄██   ███   ▀███▀ ██    ▀████ ▀█▄██ 
                   ██                                                     
                 ▀▀▀{limp}""")
+
 def jogar_forca():
     printar_titulo()
     input('                       APERTE ENTER PARA COMEÇAR')
@@ -157,9 +158,10 @@ def jogar_forca():
     desenhar_forca(erro,letras)
     while True:
         print(*tracinhos)
+        print(f'A palavra tem {len(palavra_escolhida)} letras.')
         letra = perguntar_letra(palavra_escolhida,letras)
         letras.append(letra)
-        comparacao = comparar_listas(letra,palavra_escolhida,erro,tracinhos)
+        comparacao = comparar_listas(letra,palavra_escolhida,tracinhos)
         if letra == palavra_escolhida:
             vencer()
             break
