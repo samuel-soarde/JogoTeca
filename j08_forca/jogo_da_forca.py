@@ -20,7 +20,7 @@ def escolher_palavra() -> str:
                 'RUSSIA','JAPAO','CHINA','ALEMANHA','INGLATERRA','BORRACHA','LAPIS','CARTEIRA','CADEIRA']
     return random.choice(palavras)
 
-def desenhar_forca(erro:int):
+def desenhar_forca(erro:int,letras):
     """imprime o desenho da forca dependendo da quatidade de erros"""
     limpar_tela()
     printar_titulo()
@@ -34,6 +34,7 @@ def desenhar_forca(erro:int):
   |   
   |
 -----""")
+        print(f"{limp}Letras usadas:",*letras)
     elif erro == 1:
         print(r"""
   ______
@@ -43,6 +44,7 @@ def desenhar_forca(erro:int):
   |   
   |
 -----""")
+        print(f"{limp}Letras usadas:",*letras)
     elif erro == 2:
         print(r"""
   ______
@@ -52,6 +54,7 @@ def desenhar_forca(erro:int):
   |   
   |
 -----""")
+        print(f"{limp}Letras usadas:",*letras)
     elif erro == 3:
         print(r"""
   ______
@@ -61,6 +64,7 @@ def desenhar_forca(erro:int):
   |   
   |
 -----""")
+        print(f"{limp}Letras usadas:",*letras)
     elif erro == 4:
         print(r"""
   ______
@@ -70,6 +74,7 @@ def desenhar_forca(erro:int):
   |   
   |
 -----""")
+        print(f"{limp}Letras usadas:",*letras)
     elif erro == 5:
         print(r"""
   ______
@@ -79,6 +84,7 @@ def desenhar_forca(erro:int):
   |   /
   |
 -----""")
+        print(f"{limp}Letras usadas:",*letras)
     elif erro >= 6:
         print(f'{verm}')
         print(r"""
@@ -89,7 +95,8 @@ def desenhar_forca(erro:int):
   |   /\
   |
 -----""")
-        print(f'VOCÊ PERDEU!{limp}')
+        print(f"{limp}Letras usadas:",*letras)
+        print(f'{verm}VOCÊ PERDEU!{limp}')
     print(limp)
 
 def gerar_tracinhos(palavra:str) -> list:
@@ -100,11 +107,15 @@ def gerar_tracinhos(palavra:str) -> list:
         tracinhos.append('_')
     return tracinhos
 
-def perguntar_letra() -> str:
+def perguntar_letra(pc,letras) -> str:
     """Pergunta uma letra ao usuário"""
     pessoa = input('Digite UMA letra: ').upper()
+    if pessoa == pc:
+        return pessoa
     while len(pessoa) != 1 or pessoa.isnumeric():
-        input(print('UMA LETRA!'))
+        pessoa = input('UMA LETRA!').upper()
+    while pessoa in letras:
+        pessoa = input('DIGITE OUTRA LETRA: ').upper()
     return pessoa
 
 def comparar_listas(pessoa,palavra, erros, tracinhos):
@@ -119,6 +130,9 @@ def comparar_listas(pessoa,palavra, erros, tracinhos):
     else:
         return False
 
+def vencer():
+    print('Você VENCEU!')
+    print('PARABÉNS!')
 
 
 #função pro main: daq pra baixo
@@ -132,26 +146,38 @@ def printar_titulo():
                   ██                                                     
                 ▀▀▀{limp}""")
 def jogar_forca():
+    printar_titulo()
+    input('                       APERTE ENTER PARA COMEÇAR')
+    limpar_tela()
     erro = 0
+    letras = []
     palavra_escolhida = escolher_palavra()
     print(limp)
     tracinhos = gerar_tracinhos(palavra_escolhida)
-    desenhar_forca(erro)
+    desenhar_forca(erro,letras)
     while True:
         print(*tracinhos)
-        letra = perguntar_letra()
+        letra = perguntar_letra(palavra_escolhida,letras)
+        letras.append(letra)
         comparacao = comparar_listas(letra,palavra_escolhida,erro,tracinhos)
-        if comparacao == False:
+        if letra == palavra_escolhida:
+            vencer()
+            break
+        elif ''.join(tracinhos) == palavra_escolhida:
+            vencer()
+            break
+        elif comparacao == False:
             erro += 1
             if erro >= 6:
-                desenhar_forca(erro)
+                desenhar_forca(erro,letras)
                 print('A palavra é:',palavra_escolhida)
                 break
             else:
-                desenhar_forca(erro)
+                desenhar_forca(erro,letras)
                 print('Você errou!')
         else:
-            desenhar_forca(erro)
+            desenhar_forca(erro,letras)
             print('Você acertou!')
 
-
+if __name__ == "__main__":
+    jogar_forca()
