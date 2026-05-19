@@ -16,7 +16,10 @@ def limpar_tela(tempo:int=5):
     "Limpa a tela após N segundos, onde N por padrão é 5"
     sleep(tempo)
     os.system('cls')
-dia = random.randint(1,8)
+
+dia = 0
+while dia != 8:
+    dia = random.randint(1,8)
 
 caminho_imagem = "wedont.jpg"
 

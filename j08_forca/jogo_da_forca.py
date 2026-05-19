@@ -154,36 +154,44 @@ def jogar_forca():
     printar_titulo()
     input('                       APERTE ENTER PARA COMEÇAR')
     limpar_tela()
+    #Inicio do jogo
     erro = 0
     letras = []
+    #setando variáveis
     palavra_escolhida = escolher_palavra()
-    print(limp)
+    print(limp) #tirar a cor
     tracinhos = gerar_tracinhos(palavra_escolhida)
     desenhar_forca(erro,letras)
     while True:
         print(*tracinhos)
         print(f'A palavra tem {len(palavra_escolhida)} letras.')
+        #informações sobre a palvra
         letra = perguntar_letra(palavra_escolhida,letras)
-        letras.append(letra)
+        letras.append(letra) #lista para mostrar as letras já usadas
         comparacao = comparar_listas(letra,palavra_escolhida,tracinhos)
         if letra == palavra_escolhida:
             vencer()
             break
+        #se a variável letra for igual à palavra_escolhida, vence
         elif ''.join(tracinhos) == palavra_escolhida:
             vencer()
             break
+        #se a junção de todas as letras for igual à palavra_escolhida, vence
         elif comparacao == False:
             erro += 1
             if erro >= 6:
                 desenhar_forca(erro,letras)
                 print('A palavra é:',palavra_escolhida)
                 break
+                #se errar 6 vezes, perde.
             else:
                 desenhar_forca(erro,letras)
                 print('Você errou!')
+                #se errar, mas ter menos de 6 erros, continua.
         else:
             desenhar_forca(erro,letras)
             print('Você acertou!')
+            #se acertar a letra, continua.
 
 if __name__ == "__main__":
     jogar_forca()
