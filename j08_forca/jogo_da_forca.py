@@ -25,6 +25,7 @@ def desenhar_forca(erro:int,letras):
     limpar_tela()
     printar_titulo()
     print(rosa)
+    letras_ordenadas = sorted(letras)
     if erro == 0:
         print(r"""
   ______
@@ -34,7 +35,7 @@ def desenhar_forca(erro:int,letras):
   |   
   |
 -----""")
-        print(f"{limp}Letras usadas:",*letras)
+        print(f"{limp}Letras usadas:",*letras_ordenadas)
     elif erro == 1:
         print(r"""
   ______
@@ -44,7 +45,7 @@ def desenhar_forca(erro:int,letras):
   |   
   |
 -----""")
-        print(f"{limp}Letras usadas:",*letras)
+        print(f"{limp}Letras usadas:",*letras_ordenadas)
     elif erro == 2:
         print(r"""
   ______
@@ -54,7 +55,7 @@ def desenhar_forca(erro:int,letras):
   |   
   |
 -----""")
-        print(f"{limp}Letras usadas:",*letras)
+        print(f"{limp}Letras usadas:",*letras_ordenadas)
     elif erro == 3:
         print(r"""
   ______
@@ -64,7 +65,7 @@ def desenhar_forca(erro:int,letras):
   |   
   |
 -----""")
-        print(f"{limp}Letras usadas:",*letras)
+        print(f"{limp}Letras usadas:",*letras_ordenadas)
     elif erro == 4:
         print(r"""
   ______
@@ -74,7 +75,7 @@ def desenhar_forca(erro:int,letras):
   |   
   |
 -----""")
-        print(f"{limp}Letras usadas:",*letras)
+        print(f"{limp}Letras usadas:",*letras_ordenadas)
     elif erro == 5:
         print(r"""
   ______
@@ -84,7 +85,7 @@ def desenhar_forca(erro:int,letras):
   |   /
   |
 -----""")
-        print(f"{limp}Letras usadas:",*letras)
+        print(f"{limp}Letras usadas:",*letras_ordenadas)
     elif erro >= 6:
         print(f'{verm}')
         print(r"""
@@ -95,7 +96,7 @@ def desenhar_forca(erro:int,letras):
   |   /\
   |
 -----""")
-        print(f"{limp}Letras erradas:",*letras)
+        print(f"{limp}Letras erradas:",*letras_ordenadas)
         print(f'{verm}VOCÊ PERDEU!{limp}')
     print(limp)
 
