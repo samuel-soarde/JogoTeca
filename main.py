@@ -12,10 +12,13 @@ limp = '\033[m'
 import random
 import os
 from time import sleep
-def limpar_tela(tempo=5):
+def limpar_tela(tempo:int=5):
+    "Limpa a tela após N segundos, onde N por padrão é 5"
     sleep(tempo)
     os.system('cls')
 dia = random.randint(1,8)
+
+caminho_imagem = "wedont.jpg"
 
 while True:
     print(f"""{cian}
@@ -72,9 +75,12 @@ while True:
     elif escolha == '8':
         from j08_forca.jogo_da_forca import jogar_forca
         jogar_forca() #testado
+    elif escolha == '67':
+        if os.name == "nt":
+            os.startfile(caminho_imagem)
         
     else:
         print('Escolha entre 1 à 8!')
-        sleep(2)
+        limpar_tela(1)
         continue
     limpar_tela()
